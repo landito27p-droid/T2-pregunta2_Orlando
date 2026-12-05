@@ -13,3 +13,8 @@ Feature: Pruebas integrales de Login AcmeBank
     And ingreso la contraseña "incorrecta"
     And hago clic en Login
     Then deberia aparecer el mensaje "Credenciales inválidas"
+
+  Scenario: Campos vacios
+    Given que ingreso a la pagina de AcmeBank
+    When hago clic en Login sin ingresar datos
+    Then deberia aparecer el mensaje "Todos los campos son obligatorios"
